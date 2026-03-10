@@ -1,0 +1,26 @@
+/* SparkleClean - Simple Custom Styles */
+
+body {
+    font-family: Arial, sans-serif;
+}
+
+/* Make images same height in gallery */
+.img-fluid {
+    height: 220px;
+    object-fit: cover;
+    width: 100%;
+}
+
+/* Card hover effect */
+.card:hover {
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+}
+
+/* Footer links */
+footer a {
+    text-decoration: none;
+}
+
+footer a:hover {
+    text-decoration: underline;
+}
